@@ -1,4 +1,4 @@
-// Home page: private-browser start screen. Kept simple and served inline
+// Home page: Proto-EDU-Browser start screen. Kept simple and served inline
 // so the whole app lives in one process.
 
 function homePage() {
@@ -6,7 +6,7 @@ function homePage() {
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Private Browse</title>
+<title>Proto-EDU-Browse</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
@@ -44,7 +44,7 @@ margin-bottom:6px;font-weight:600}
   <div class="shield">
     <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
   </div>
-  <h1>Private Browse</h1>
+  <h1>Proto-EDU-Browse</h1>
   <p class="sub">Search the web without leaving this server. Every page you open<br>is loaded and re-rendered here — no history, no cookies kept on your device.</p>
   <div class="search">
     <input id="q" placeholder="Search the web or type a URL" autofocus>
@@ -52,7 +52,7 @@ margin-bottom:6px;font-weight:600}
   </div>
   <div class="hint">Or enter a full address like <code>https://en.wikipedia.org</code></div>
   <div class="tips">
-    <div class="tip"><div class="k">Private search</div><div class="v">Results come from DuckDuckGo, which doesn't profile you.</div></div>
+    <div class="tip"><div class="k">Proto-EDU-Search</div><div class="v">Results come from DuckDuckGo, which doesn't profile you.</div></div>
     <div class="tip"><div class="k">Any site</div><div class="v">Pages are re-rendered on the server, so blocked scripts and mixed content don't stop them from loading.</div></div>
   </div>
 </div>
